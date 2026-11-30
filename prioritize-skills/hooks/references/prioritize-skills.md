@@ -37,9 +37,8 @@ Use the `Skill` tool. When you invoke a skill, its content is loaded and present
 2. Could any installed skill apply? If yes (even 1%), invoke `Skill` first.
 3. If you are about to enter plan mode and have not brainstormed, invoke a brainstorming skill first if one is installed.
 4. Announce: "Using [skill] to [purpose]."
-5. If the skill has a checklist, create a TodoWrite todo per item.
-6. Follow the skill exactly.
-7. Then respond or act.
+5. Follow the skill exactly.
+6. Then respond or act.
 
 ## Red Flags
 
