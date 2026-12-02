@@ -38,6 +38,7 @@ Foundational plugins that shape how Claude operates across all other skills and 
 | Plugin | Description |
 |--------|-------------|
 | [**prioritize-skills**](prioritize-skills/README.md) | Directive injected at session and subagent start that requires checking for and invoking applicable skills before responding or acting. Adapted from [obra/superpowers](https://github.com/obra/superpowers) (MIT) |
+| [**curated-system-prompt**](curated-system-prompt/README.md) | Cut-down replacement for Claude Code's default system prompt, injected at session and subagent start; use with `--system-prompt "."` |
 
 ### Rule plugins
 

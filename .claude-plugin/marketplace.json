@@ -90,6 +90,14 @@
       "tags": ["skills", "workflow", "prioritization"]
     },
     {
+      "name": "curated-system-prompt",
+      "source": "./curated-system-prompt",
+      "description": "Injects a cut-down replacement for Claude Code's default system prompt at session and subagent start, for use with --system-prompt \".\"",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["system-prompt", "context-efficiency", "hooks"]
+    },
+    {
       "name": "enforce-lint-go",
       "source": "./enforce-lint-go",
       "description": "Enforce golangci-lint: run on Stop, block git commit on failure, block //nolint directives and edits to .golangci.yml",

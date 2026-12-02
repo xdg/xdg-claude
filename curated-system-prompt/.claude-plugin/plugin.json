@@ -1,0 +1,9 @@
+{
+  "name": "curated-system-prompt",
+  "version": "0.1.0",
+  "description": "Injects a cut-down replacement for Claude Code's default system prompt at session and subagent start, for use with --system-prompt \".\"",
+  "author": {
+    "name": "David Golden",
+    "email": "xdg@xdg.me"
+  }
+}
