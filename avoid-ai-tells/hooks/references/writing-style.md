@@ -35,6 +35,9 @@ Do not use these devices unless the content genuinely requires them:
 - Tricolons assembled for rhythm rather than because there are three things
 - Dash chains for emphasis
 - Dramatic sentence fragments. For effect.
+- Verbless noun-comma-modifier lines, in prose, titles, or taglines
+  ("Four examples, in order"; "How it works, step by step"). Use a
+  sentence or a plain label.
 - Importance puffery ("marks a pivotal moment," "represents a significant shift," "part of a broader movement," "stands as a testament to")
 - Significance labels that tell the reader which part matters ("the real
   fix," "the key insight," "the part that matters," "that's the whole point")

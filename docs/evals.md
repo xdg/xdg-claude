@@ -11,7 +11,7 @@ Suites live in `<plugin>/evals/` and run with `claude plugin eval` (Claude Code
 
 | Plugin | Cases | Command (from the repo root) |
 |---|---|---|
-| `avoid-ai-tells` | 2 | `make eval-avoid-ai-tells` |
+| `avoid-ai-tells` | 4 | `make eval-avoid-ai-tells` |
 | `decision-log` | 4 | `make eval-decision-log` |
 | `git-commit-agent` | 3 | `make eval-git-commit-agent` |
 | `prioritize-skills` | 13, each with a generated control | `make eval-prioritize-skills` |
