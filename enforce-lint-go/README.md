@@ -28,13 +28,13 @@ Install per-project, not globally. The hooks fire on every Stop, Bash, and Edit/
 From the project root:
 
 ```
-claude plugin marketplace add xdg-dev/xdg-claude --scope project
+claude plugin marketplace add xdg/xdg-claude --scope project
 claude plugin install enforce-lint-go@xdg-claude --scope project
 ```
 
 Both commands write to the repo's `.claude/settings.json`. Commit it so the whole team picks the plugin up automatically.
 
-Equivalent in-session: `/plugin marketplace add xdg-dev/xdg-claude` then `/plugin install enforce-lint-go@xdg-claude` -- but the interactive `/plugin install` defaults to `user` scope (machine-wide), which you do **not** want for a language-specific enforcement plugin. Stick to the CLI with `--scope project`, or edit `.claude/settings.json` directly:
+Equivalent in-session: `/plugin marketplace add xdg/xdg-claude` then `/plugin install enforce-lint-go@xdg-claude` -- but the interactive `/plugin install` defaults to `user` scope (machine-wide), which you do **not** want for a language-specific enforcement plugin. Stick to the CLI with `--scope project`, or edit `.claude/settings.json` directly:
 
 ```json
 {
