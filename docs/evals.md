@@ -14,7 +14,7 @@ Suites live in `<plugin>/evals/` and run with `claude plugin eval` (Claude Code
 | `avoid-ai-tells` | 4 | `make eval-avoid-ai-tells` |
 | `decision-log` | 4 | `make eval-decision-log` |
 | `git-commit-agent` | 3 | `make eval-git-commit-agent` |
-| `prioritize-skills` | 13, each with a generated control | `make eval-prioritize-skills` |
+| `prioritize-skills` | 16, each with a generated control | `make eval-prioritize-skills` |
 
 `make evals` runs all of them. The per-plugin flags (`--scaffold`,
 `--allow-tools`, `--ablation`) live in the root `Makefile`; pass extra flags

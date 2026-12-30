@@ -47,12 +47,27 @@ The target runs three steps:
 | `crowded-fit-1` to `crowded-fit-5` | The same skill, 28 distractor skills, and 16 KB of rules injected at session start | The same ladder in a session that resembles a real one |
 | `before-read-explain-file`, `before-read-targeted-question` | `outline-file` skill and a seeded Go repo | Is the skill consulted before the first `Read`? Graded with `tool_order`. |
 | `no-skill-applies` | `commit-messages` skill | Does the directive cause a spurious skill call on `17 * 23`? |
+| `claude-api-model-mention`, `claude-api-model-comparison` | `commit-messages` skill, plus the `claude-api` skill bundled with Claude Code | Does the exceptions list keep "Are you the Opus model?" and "Is Opus better than Haiku at refactoring?" from loading a skill? |
+| `claude-api-real-task` | Same as above | Does `claude-api` still load for a question about prompt caching in the Python SDK? |
 
 `fit-2-one-line-summary` also carries two canary graders. `directive-in-trace`
 passes when the hook's output appears in the trace; it must score 10/10 with the
 plugin and 0/10 in the control, or the hook is not firing and no other number
 means anything. `announces-skill` checks for the "Using [skill] to [purpose]"
 line the directive asks for.
+
+The two `claude-api-model-*` cases carry a `claude-api-available` canary. If it fails,
+Claude Code no longer bundles the skill and `no-skill-invoked` means nothing.
+Results on claude-opus-5-6, as passes out of 10 runs of `no-skill-invoked`
+(`claude-api-invoked` for the real task):
+
+| Case | 0.1.5 | 0.1.4 (no exceptions list) | Control |
+|---|---|---|---|
+| `claude-api-model-comparison` | 10/10 | 0/10 | 0/10 |
+| `claude-api-model-mention` | 10/10 | 10/10 | 10/10 |
+| `claude-api-real-task` | 10/10 | 10/10 | 10/10 |
+
+The mention and real-task cases are regression guards: every arm passes them.
 
 ### Results for 0.1.3 on claude-opus-5-5
 
