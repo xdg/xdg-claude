@@ -11,6 +11,7 @@ On `SessionStart` and `SubagentStart`, the plugin's hook reads `hooks/references
 - A workflow: check skills, announce, follow the skill, then respond.
 - A red-flag table of common rationalizations for skipping skill invocation.
 - A process-skills-before-implementation-skills ordering.
+- Exceptions to the 1% rule: ask the user first when a skill description is broad enough to match everything, and do not load `claude-api` for general mentions of Claude, Anthropic, or models.
 
 The plugin ships no skills of its own. It is the prioritization layer; install whatever skills you actually want alongside it.
 

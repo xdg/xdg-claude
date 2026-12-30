@@ -69,6 +69,15 @@ When multiple skills could apply:
 "Let's build X" -> brainstorming first, then implementation skills.
 "Fix this bug" -> debugging first, then domain-specific skills.
 
+## Exceptions
+
+If a skill description is overly broad such that "1% chance" applies to
+everything, ask the user first.
+
+Specific skill exceptions:
+
+- claude-api: do not load for general mentions of Claude/Anthropic/models
+
 ## Skill Types
 
 - **Rigid** (e.g. TDD, debugging): follow exactly. Do not adapt away the discipline.
